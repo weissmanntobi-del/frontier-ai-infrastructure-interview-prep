@@ -32,9 +32,9 @@ It is especially helpful if you want:
 * More coding problems with solutions
 * Personalized answer-review workflows
 
-## Frontier AI Interview Playbook
+## Anthropic Interview Playbook
 
-For advanced preparation, you can get the **Frontier AI Interview Playbook** here:
+For advanced preparation, you can get the **Anthropic Interview Playbook** here:
 
 https://tobiweissmann.gumroad.com/l/bloegh
 
