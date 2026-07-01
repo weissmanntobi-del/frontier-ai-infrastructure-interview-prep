@@ -125,21 +125,6 @@ Use the official career pages for current role names and expectations, because r
 - [Google DeepMind Careers](https://deepmind.google/careers/)
 
 ---
-
-## How to use this repo on Reddit or LinkedIn
-
-A good answer to someone asking “How do I prepare for OpenAI / Anthropic / Cohere?” is not:
-
-> Buy my course.
-
-A better answer is:
-
-> Prepare by role. A Research Software Engineer, Solutions Engineer, and AI Infrastructure SWE are evaluated differently. Start with the role map, then practice system design, production debugging, and AI reliability cases.
-
-Then share the relevant file from this repo.
-
----
-
 ## Contribution guidelines
 
 Good contributions include:
