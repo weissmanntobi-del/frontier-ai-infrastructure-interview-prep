@@ -135,10 +135,5 @@ Good contributions include:
 - Clearer explanations of AI infrastructure concepts
 - Corrections to stale company-role information
 
-Avoid:
 
-- Leaked interview questions
-- Claims that any file is official company guidance
-- Hype without engineering detail
-- Copy-pasted job descriptions
 
