@@ -13,6 +13,11 @@ This repo is designed for candidates who want to prepare beyond generic LeetCode
 - Research engineering vs production engineering expectations
 - Customer-facing AI solution design
 
+## Anthropic Interview Playbook
+
+For advanced preparation, you can get the **Anthropic Interview Playbook** here:
+https://tobiweissmann.gumroad.com/l/bloegh
+
 > **Important disclaimer**  
 > This repository is not affiliated with, endorsed by, or sponsored by OpenAI, Anthropic, Cohere, Mistral AI, Google DeepMind, or any other company. It is a public preparation guide based on common AI infrastructure patterns, public job descriptions, and production engineering interview expectations.
 
